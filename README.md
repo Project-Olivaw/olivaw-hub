@@ -1,3 +1,9 @@
+<a href="https://github.com/Project-Olivaw"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/olivaw-lockup-project-dark.png">
+  <img src="docs/brand/olivaw-lockup-project-light.png" alt="Project Olivaw" width="300">
+</picture></a><br>
+<sub>Part of <a href="https://github.com/Project-Olivaw">Project Olivaw</a> · <a href="https://github.com/Project-Olivaw/.github/blob/main/brand/README.md">brand guidelines</a></sub>
+
 # olivaw-hub
 
 The telemetry hub for Olivaw vehicles. One Rust binary that:
